@@ -4,19 +4,19 @@
 
 3) Estamos agora em um esforço para criarmos um script para automatizar essa tarefa. Por três motivos:
 
-a) Demora um tempo considerável;
+3.1) Demora um tempo considerável;
 
-b) Os arquivos apesar de toda a dedicação ainda saem imprecisos;
+3.2) Os arquivos apesar de toda a dedicação ainda saem imprecisos;
 
-c) No caso de novas demandas podemos responder rapidamente e eficazmente.
+3.3) No caso de novas demandas podemos responder rapidamente e eficazmente.
 
 4) Buscamos aprender as seguintes tecnologias:
 
-a) HTML 5, uma vez que os arquivos do Google Earth seguem o padrão XML e para criar um site na intranet do MCTIC;
+4.1) HTML 5, uma vez que os arquivos do Google Earth seguem o padrão XML e para criar um site na intranet do MCTIC;
 
-b) CSS3 pára que se possa formatar tudo de maneira otimizada;
+4.2) CSS3 pára que se possa formatar tudo de maneira otimizada;
 
-c) LESS para a automação dos scripts CSS
+4.2.1) LESS para a automação dos scripts CSS3;
 
-d) JavaScript ou JS para automatização das tarefas.
+4.3) JavaScript ou JS para automatização das tarefas.
 
