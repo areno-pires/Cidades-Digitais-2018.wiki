@@ -16,5 +16,7 @@ a) HTML 5, uma vez que os arquivos do Google Earth seguem o padrão XML e para c
 
 b) CSS3 pára que se possa formatar tudo de maneira otimizada;
 
-c) JavaScript ou JS para automatização das tarefas.
+c) LESS para a automação dos scripts CSS
+
+d) JavaScript ou JS para automatização das tarefas.
 
